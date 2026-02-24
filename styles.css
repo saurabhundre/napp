@@ -26,6 +26,8 @@
 html {
   font-size: 16px;
   -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  tap-highlight-color: transparent;
 }
 
 body {
@@ -40,6 +42,14 @@ body {
 a {
   color: inherit;
   text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  tap-highlight-color: transparent;
+}
+
+a:active,
+button:active {
+  -webkit-tap-highlight-color: transparent;
+  tap-highlight-color: transparent;
 }
 
 /* ----- Header ----- */
@@ -488,7 +498,7 @@ a {
 
 .video-lectures-title {
   flex: 1;
-  font-size: 1.5rem;
+  font-size: 18px;
   font-weight: 700;
   color: var(--text);
   margin: 0;
@@ -603,8 +613,8 @@ a {
 .subject-card {
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding: 14px 16px;
+  gap: 12px;
+  padding: 12px 12px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -622,7 +632,7 @@ a {
   width: 72px;
   height: 72px;
   min-width: 56px;
-  border-radius: 16px;
+  border-radius: 12px;
   object-fit: cover;
   background: var(--border);
 }
@@ -741,7 +751,7 @@ a {
 }
 
 .video-teacher-card-name {
-  font-size: 1rem;
+  font-size: 14px;
   font-weight: 700;
   color: var(--text);
   margin: 0 0 2px;
@@ -1708,7 +1718,7 @@ a {
   color: var(--text-muted);
   margin-bottom: 6px;
   line-height: 1.4;
-  padding-right: 36px;
+  padding-right: 16px;
   margin-top: 4px;
 }
 
@@ -1881,20 +1891,20 @@ a {
   color: var(--blue);
 }
 
-/* Inactive: outline icons */
+/* Inactive: outline icons (thinner weight) */
 .bottom-nav .nav-icon {
   font-size: 26px;
   width: 26px;
   height: 26px;
   color: var(--text-muted);
   transition: color 0.2s ease, font-variation-settings 0.2s ease;
-  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
 }
 
-/* Active: filled icon + blue */
+/* Active: filled icon + blue (thinner weight) */
 .bottom-nav-item.active .nav-icon {
   color: var(--blue);
-  font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 24;
+  font-variation-settings: "FILL" 1, "wght" 300, "GRAD" 0, "opsz" 24;
 }
 
 /* ----- Responsive: center on larger screens ----- */
